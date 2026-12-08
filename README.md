@@ -62,10 +62,24 @@ The ultrasonic sensor continuously measures the distance to nearby objects and s
 ---
 
 ## 📂 Project Contents
-• Arduino Source Code  
-• Project PPT Presentation  
-• Project Poster  
-• Hardware Model Images  
+- [Arduino source code](./Source%20code) (stored as `Source code` in this repository)
+- Project PPT Presentation (add file when available)
+- Project Poster (add file when available)
+- Hardware Model Images (add files when available)
+
+---
+
+## 🧰 Firmware Setup
+
+The Arduino sketch uses these libraries:
+- **AFMotor** — motor control for the Adafruit Motor Shield v1-compatible setup
+- **NewPing** — ultrasonic distance measurements
+- **Servo** — servo positioning for sensor scanning
+
+Install the required libraries through the Arduino IDE Library Manager where available, or from the library installation instructions linked in the source-code comments. Select the board and port in the Arduino IDE, then upload the sketch.
+
+> **Hardware compatibility note:** The sketch uses `AFMotor`, which is intended for specific motor-shield hardware. Confirm your motor driver, wiring, power supply, and pin connections match the sketch before powering the robot. The README lists component alternatives, but they may not be interchangeable without code or wiring changes.
+
 
 ---
 
